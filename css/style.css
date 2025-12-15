@@ -1,0 +1,107 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* for sticky footer */
+}
+
+main {
+    flex: 1; /* main content grows to push footer down */
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    height: 90vh;
+    background: linear-gradient(135deg, #0d6efd, #084298);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+/* ===== Feature Cards ===== */
+.feature-card {
+    padding: 30px;
+    font-size: 1.2rem;
+    border-radius: 20px;
+    transition: .3s;
+    cursor: default;
+}
+
+.feature-card:hover {
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Login / Register Cards ===== */
+.login-card {
+    width: 380px;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0,0,0,.2);
+}
+
+/* ===== Toast / Alerts ===== */
+.toast-msg {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #198754;
+    color: #fff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    z-index: 1000;
+}
+
+/* ===== Cards ===== */
+.card {
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.card:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #0d6efd;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    flex-shrink: 0;
+}
+
+/* ===== Forms ===== */
+input.is-invalid {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 0.2rem rgba(220,53,69,.25);
+}
+
+input.is-valid {
+    border-color: #198754 !important;
+    box-shadow: 0 0 0 0.2rem rgba(25,135,84,.25);
+}
+
+/* ===== Responsive adjustments ===== */
+@media (max-width: 768px) {
+    .feature-card, .login-card {
+        width: 100% !important;
+    }
+    .hero {
+        height: 70vh;
+        padding: 20px;
+    }
+}
